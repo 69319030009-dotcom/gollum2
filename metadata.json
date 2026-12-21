@@ -1,0 +1,6 @@
+{
+  "name": "FITNESS PRO",
+  "description": "ระบบจัดการการออกกำลังกายและติดตามพัฒนาการแบบครบวงจร รองรับภาษาไทยและอังกฤษ พร้อมโหมดทดลองใช้งานและสคีมา Supabase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
